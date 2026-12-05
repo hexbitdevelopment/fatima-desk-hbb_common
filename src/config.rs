@@ -123,8 +123,8 @@ const CHARS: &[char] = &[
 
 // Fatima Desk server on the VPS (~/fatimadesk-server): ID server on 21216; the
 // NAT test (21215) and relay (21217) ports are derived as -1 / +1 from it.
-pub const RENDEZVOUS_SERVERS: &[&str] = &["217.77.7.236:21216"];
-pub const RS_PUB_KEY: &str = "aJVhTH6HNoPGjnx5RsWJIk3lUZKFN2ZfvMJBJU7N+Bs=";
+pub const RENDEZVOUS_SERVERS: &[&str] = &["fd.valahu.org:21216"];
+pub const RS_PUB_KEY: &str = "argSb66eC296U5FU+G3wSzS7Fe2fYGb3jpe74iO1ls8=";
 
 pub const RENDEZVOUS_PORT: i32 = 21116;
 pub const RELAY_PORT: i32 = 21117;
